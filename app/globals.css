@@ -38,7 +38,7 @@
   }
   
   .destination-card {
-    @apply relative overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-all duration-300 group cursor-pointer;
+    @apply relative overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer;
   }
   
   .destination-card img {
